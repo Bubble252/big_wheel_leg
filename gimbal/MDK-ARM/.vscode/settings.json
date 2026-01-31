@@ -1,0 +1,19 @@
+{
+    "files.associations": {
+        "ekf_ahrs.h": "c",
+        "rmmotor.h": "c",
+        "lkmotor.h": "c",
+        "shoot_task.h": "c",
+        "cmd_task.h": "c",
+        "gimbal_task.h": "c",
+        "pid.h": "c",
+        "minipc_protocol.h": "c",
+        "refereevtm.h": "c",
+        "rc_ctrl.h": "c",
+        "string.h": "c",
+        "referee.h": "c",
+        "chassis_data.h": "c",
+        "chassis_data_2.h": "c",
+        "cm_device.h": "c"
+    }
+}

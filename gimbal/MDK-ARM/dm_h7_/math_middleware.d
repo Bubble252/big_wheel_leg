@@ -1,0 +1,11 @@
+dm_h7_\math_middleware.o: ..\math\math_middleware.c
+dm_h7_\math_middleware.o: ..\math\math_middleware.h
+dm_h7_\math_middleware.o: ../Middlewares/ST/ARM/DSP/Inc/arm_math.h
+dm_h7_\math_middleware.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+dm_h7_\math_middleware.o: D:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+dm_h7_\math_middleware.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+dm_h7_\math_middleware.o: D:\keil\ARM\ARMCC\Bin\..\include\string.h
+dm_h7_\math_middleware.o: D:\keil\ARM\ARMCC\Bin\..\include\math.h
+dm_h7_\math_middleware.o: D:\keil\ARM\ARMCC\Bin\..\include\float.h
+dm_h7_\math_middleware.o: D:\keil\ARM\ARMCC\Bin\..\include\limits.h
+dm_h7_\math_middleware.o: ..\math\user_mat.h

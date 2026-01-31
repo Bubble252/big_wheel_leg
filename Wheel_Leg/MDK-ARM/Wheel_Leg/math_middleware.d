@@ -1,0 +1,11 @@
+wheel_leg\math_middleware.o: ..\math\math_middleware.c
+wheel_leg\math_middleware.o: ..\math\math_middleware.h
+wheel_leg\math_middleware.o: ../Middlewares/ST/ARM/DSP/Inc/arm_math.h
+wheel_leg\math_middleware.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+wheel_leg\math_middleware.o: C:\softwares\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+wheel_leg\math_middleware.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+wheel_leg\math_middleware.o: C:\softwares\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+wheel_leg\math_middleware.o: C:\softwares\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+wheel_leg\math_middleware.o: C:\softwares\Keil_v5\ARM\ARMCC\Bin\..\include\float.h
+wheel_leg\math_middleware.o: C:\softwares\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+wheel_leg\math_middleware.o: ..\math\user_mat.h
